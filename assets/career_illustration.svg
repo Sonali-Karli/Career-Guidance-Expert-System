@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340" role="img" aria-label="Student exploring technology careers">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#e5efff"/>
+      <stop offset="1" stop-color="#d9f5f0"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1">
+      <stop offset="0" stop-color="#4363ee"/>
+      <stop offset="1" stop-color="#8c6cf0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="274" cy="170" r="145" fill="url(#bg)"/>
+  <circle cx="111" cy="95" r="24" fill="#fff" stroke="#ccdcf4" stroke-width="3"/>
+  <path d="M105 95h12m-6-6v12" stroke="#4d5ff3" stroke-width="4" stroke-linecap="round"/>
+  <rect x="352" y="43" width="91" height="60" rx="13" fill="#fff" stroke="#d1def3" stroke-width="3"/>
+  <path d="M372 82l14-15 13 9 17-20" fill="none" stroke="#10a889" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="79" y="215" width="72" height="58" rx="12" fill="#fff" stroke="#d1def3" stroke-width="3"/>
+  <path d="M98 255v-12m15 12v-25m15 25v-17" stroke="#8a70ec" stroke-width="9" stroke-linecap="round"/>
+  <path d="M365 181c15-15 36-15 51 0-15 15-36 15-51 0z" fill="#fff" stroke="#b9c9f2" stroke-width="3"/>
+  <circle cx="391" cy="181" r="7" fill="#4d5ff3"/>
+  <rect x="174" y="204" width="196" height="105" rx="14" fill="#203b69"/>
+  <rect x="185" y="214" width="174" height="77" rx="7" fill="url(#screen)"/>
+  <path d="M253 238l-15 15 15 15m25-30 15 15-15 15m3-37-15 44" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M152 310h241l-16 13H168z" fill="#8ca4ca"/>
+  <path d="M229 193c3-37 20-60 48-60 26 0 42 22 44 60l-19 34h-55z" fill="#f6c9a6"/>
+  <path d="M224 184c-1-32 18-57 50-57 24 0 42 18 45 45-18-6-33-16-43-31-8 20-26 34-52 43z" fill="#172c54"/>
+  <path d="M233 196c-18 6-31 20-38 42l-12 42h49l24-52zm75 0c18 6 31 20 38 42l12 42h-49l-24-52z" fill="#4d5ff3"/>
+  <path d="M244 205c4 13 14 21 29 21 14 0 24-8 29-21l-12 56h-34z" fill="#fff"/>
+  <path d="M245 162c4-17 17-27 31-27 16 0 29 11 31 28l-2 19c-2 17-14 29-29 29-16 0-28-12-30-29z" fill="#f3bd96"/>
+  <path d="M246 157c10-1 19-8 24-18 10 11 23 17 38 18l-2-10c-5-17-17-26-32-26-17 0-28 11-31 27z" fill="#172c54"/>
+</svg>
